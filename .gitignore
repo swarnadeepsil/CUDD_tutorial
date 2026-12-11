@@ -1,0 +1,32 @@
+﻿# C++ compiled files
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# Python
+__pycache__/
+*.py[cod]
+*.prof
+.venv/
+venv/
+.env
+
+# Build files
+build/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
